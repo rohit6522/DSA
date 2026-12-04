@@ -4,7 +4,7 @@ class Solution {
         
         int n = s.length();
 
-        for(int i=0;i<n;i++){
+        for(int i=0;i<=n/2;i++){
             int j = n-i-1;
 
             if(s.charAt(i) == s.charAt(j)){
