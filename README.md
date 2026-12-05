@@ -40,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0094-binary-tree-inorder-traversal](https://github.com/rohit6522/DSA/tree/master/0094-binary-tree-inorder-traversal) |
 | [0224-basic-calculator](https://github.com/rohit6522/DSA/tree/master/0224-basic-calculator) |
 | [0232-implement-queue-using-stacks](https://github.com/rohit6522/DSA/tree/master/0232-implement-queue-using-stacks) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/rohit6522/DSA/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Design
 |  |
 | ------- |
@@ -74,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0443-string-compression](https://github.com/rohit6522/DSA/tree/master/0443-string-compression) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/rohit6522/DSA/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1768-merge-strings-alternately](https://github.com/rohit6522/DSA/tree/master/1768-merge-strings-alternately) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/rohit6522/DSA/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/rohit6522/DSA/tree/master/3884-first-matching-character-from-both-ends) |
 ## Recursion
 |  |
@@ -148,6 +150,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0067-add-binary](https://github.com/rohit6522/DSA/tree/master/0067-add-binary) |
 | [0867-transpose-matrix](https://github.com/rohit6522/DSA/tree/master/0867-transpose-matrix) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/rohit6522/DSA/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Matrix
 |  |
 | ------- |
