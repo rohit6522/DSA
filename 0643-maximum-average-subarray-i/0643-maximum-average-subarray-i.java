@@ -25,7 +25,7 @@ class Solution {
         int maxSum = sum;
 
         for(int i=k;i<n;i++){
-            sum = sum- nums[i-k];
+            sum -= nums[i-k];
             sum+= nums[i];
             maxSum=Math.max(maxSum,sum);
         }
